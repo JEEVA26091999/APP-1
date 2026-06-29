@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Network Dashboard",
+  "description": "Monitor connected devices, view data usage, and manage network access.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
